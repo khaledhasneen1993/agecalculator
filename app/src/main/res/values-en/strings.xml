@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Advanced Age Calculator</string>
+
+    <string name="choose_language">Choose Language</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
+
+    <string name="enter_birth_date">Enter your birth date</string>
+    <string name="gregorian">Gregorian</string>
+    <string name="hijri">Hijri</string>
+    <string name="day">Day</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="calculate_my_age">Calculate My Age</string>
+    <string name="invalid_date">Invalid date, please check your input</string>
+
+    <string name="section_age">Age</string>
+    <string name="age_summary">%1$d years, %2$d months, %3$d days</string>
+
+    <string name="section_units">Age in Different Units</string>
+    <string name="unit_months">In Months</string>
+    <string name="unit_weeks">In Weeks</string>
+    <string name="unit_hours">In Hours</string>
+    <string name="unit_minutes">In Minutes</string>
+
+    <string name="section_countdown">Next Birthday Countdown</string>
+    <string name="next_birthday_date">Your next birthday date: %1$s</string>
+    <string name="next_birthday_day">Falls on %1$s</string>
+    <string name="countdown_format">%1$d d : %2$02d h : %3$02d m : %4$02d s</string>
+
+    <string name="section_facts">Fun Facts About You</string>
+    <string name="fact_birth_day">You were born on</string>
+    <string name="fact_season">Birth Season</string>
+    <string name="fact_breaths">Approximate breaths taken</string>
+    <string name="fact_heartbeats">Approximate heartbeats</string>
+    <string name="fact_laughs">Approximate times laughed</string>
+    <string name="fact_sleep">Approximate years slept</string>
+
+    <string name="season_spring">Spring 🌸</string>
+    <string name="season_summer">Summer ☀️</string>
+    <string name="season_autumn">Autumn 🍂</string>
+    <string name="season_winter">Winter ❄️</string>
+
+    <string name="day_sunday">Sunday</string>
+    <string name="day_monday">Monday</string>
+    <string name="day_tuesday">Tuesday</string>
+    <string name="day_wednesday">Wednesday</string>
+    <string name="day_thursday">Thursday</string>
+    <string name="day_friday">Friday</string>
+    <string name="day_saturday">Saturday</string>
+
+    <string name="section_zodiac">Your Zodiac Sign</string>
+
+    <string name="zodiac_aries">Aries</string>
+    <string name="zodiac_aries_desc">Aries is bold and confident, a natural leader who loves initiative and challenge. They can be impulsive at times, but are deeply loyal to those they love.</string>
+
+    <string name="zodiac_taurus">Taurus</string>
+    <string name="zodiac_taurus_desc">Taurus is patient and practical, valuing stability and comfort. They can be stubborn, but are reliable and appreciate beauty and art.</string>
+
+    <string name="zodiac_gemini">Gemini</string>
+    <string name="zodiac_gemini_desc">Gemini is social and quick-witted, loving variety and change. They are endlessly curious and love connecting with others.</string>
+
+    <string name="zodiac_cancer">Cancer</string>
+    <string name="zodiac_cancer_desc">Cancer is emotional and sensitive, deeply caring about family and security. They have strong intuition and understand others' feelings easily.</string>
+
+    <string name="zodiac_leo">Leo</string>
+    <string name="zodiac_leo_desc">Leo is confident and charismatic, loving the spotlight and leadership. They can be proud, but are warm and fiercely loyal.</string>
+
+    <string name="zodiac_virgo">Virgo</string>
+    <string name="zodiac_virgo_desc">Virgo is organized and detail-oriented, striving for perfection in everything. They are analytical and highly practical thinkers.</string>
+
+    <string name="zodiac_libra">Libra</string>
+    <string name="zodiac_libra_desc">Libra is diplomatic and balance-seeking, always pursuing fairness and harmony. They are highly social and appreciate beauty and art.</string>
+
+    <string name="zodiac_scorpio">Scorpio</string>
+    <string name="zodiac_scorpio_desc">Scorpio is intense and mysterious, with deep emotions and unbreakable determination. They are fiercely loyal and can see through people easily.</string>
+
+    <string name="zodiac_sagittarius">Sagittarius</string>
+    <string name="zodiac_sagittarius_desc">Sagittarius is adventurous and optimistic, loving freedom and exploration. They are outspoken and always eager to learn about the world.</string>
+
+    <string name="zodiac_capricorn">Capricorn</string>
+    <string name="zodiac_capricorn_desc">Capricorn is ambitious and disciplined, patiently working toward their goals. They are highly responsible and determined to succeed.</string>
+
+    <string name="zodiac_aquarius">Aquarius</string>
+    <string name="zodiac_aquarius_desc">Aquarius is independent and innovative, always thinking outside the box. They care deeply about humanity and social causes.</string>
+
+    <string name="zodiac_pisces">Pisces</string>
+    <string name="zodiac_pisces_desc">Pisces is dreamy and sensitive, artistic by nature, with deep compassion for those around them. They have vivid imagination and deep empathy.</string>
+
+</resources>

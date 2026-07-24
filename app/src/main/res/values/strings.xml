@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">حاسبة العمر المتقدمة</string>
+
+    <!-- Language screen -->
+    <string name="choose_language">اختر اللغة</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
+
+    <!-- Input screen -->
+    <string name="enter_birth_date">أدخل تاريخ ميلادك</string>
+    <string name="gregorian">ميلادي</string>
+    <string name="hijri">هجري</string>
+    <string name="day">اليوم</string>
+    <string name="month">الشهر</string>
+    <string name="year">السنة</string>
+    <string name="calculate_my_age">احسب عمري</string>
+    <string name="invalid_date">تاريخ غير صالح، تأكد من البيانات</string>
+
+    <!-- Results screen sections -->
+    <string name="section_age">العمر</string>
+    <string name="age_summary">%1$d سنة، %2$d شهر، %3$d يوم</string>
+
+    <string name="section_units">العمر بوحدات مختلفة</string>
+    <string name="unit_months">بالأشهر</string>
+    <string name="unit_weeks">بالأسابيع</string>
+    <string name="unit_hours">بالساعات</string>
+    <string name="unit_minutes">بالدقائق</string>
+
+    <string name="section_countdown">عدّاد عيد الميلاد القادم</string>
+    <string name="next_birthday_date">تاريخ عيد ميلادك القادم: %1$s</string>
+    <string name="next_birthday_day">يوافق يوم %1$s</string>
+    <string name="countdown_format">%1$d يوم : %2$02d ساعة : %3$02d دقيقة : %4$02d ثانية</string>
+
+    <string name="section_facts">حقائق ممتعة عنك</string>
+    <string name="fact_birth_day">يوم ميلادك كان</string>
+    <string name="fact_season">فصل ميلادك</string>
+    <string name="fact_breaths">عدد الأنفاس التي تنفستها تقريباً</string>
+    <string name="fact_heartbeats">عدد دقات قلبك تقريباً</string>
+    <string name="fact_laughs">عدد مرات ضحكك تقريباً</string>
+    <string name="fact_sleep">سنوات نومك تقريباً</string>
+
+    <string name="season_spring">الربيع 🌸</string>
+    <string name="season_summer">الصيف ☀️</string>
+    <string name="season_autumn">الخريف 🍂</string>
+    <string name="season_winter">الشتاء ❄️</string>
+
+    <string name="day_sunday">الأحد</string>
+    <string name="day_monday">الاثنين</string>
+    <string name="day_tuesday">الثلاثاء</string>
+    <string name="day_wednesday">الأربعاء</string>
+    <string name="day_thursday">الخميس</string>
+    <string name="day_friday">الجمعة</string>
+    <string name="day_saturday">السبت</string>
+
+    <string name="section_zodiac">برجك الفلكي</string>
+
+    <string name="zodiac_aries">الحمل</string>
+    <string name="zodiac_aries_desc">شخصية الحمل قيادية وشجاعة، تحب المبادرة والتحدي، متحمسة وسريعة الحماس، وواثقة من نفسها بشكل كبير. يميل مواليد هذا البرج إلى الاندفاع أحياناً، لكنهم مخلصون جداً لمن يحبون.</string>
+
+    <string name="zodiac_taurus">الثور</string>
+    <string name="zodiac_taurus_desc">شخصية الثور صبورة وعملية، تحب الاستقرار والراحة، ومخلصة جداً بعلاقاتها. يتميز مواليد هذا البرج بالعناد أحياناً، لكنهم موثوقون ويقدّرون الجمال والفن.</string>
+
+    <string name="zodiac_gemini">الجوزاء</string>
+    <string name="zodiac_gemini_desc">شخصية الجوزاء اجتماعية وذكية، تحب التنوع والتجديد، وسريعة البديهة بشكل ملفت. يميل مواليد هذا البرج للفضول الدائم وحب التواصل مع الآخرين.</string>
+
+    <string name="zodiac_cancer">السرطان</string>
+    <string name="zodiac_cancer_desc">شخصية السرطان عاطفية وحساسة، تهتم كثيراً بالعائلة والأمان، ووفية جداً لمن حولها. يتميز مواليد هذا البرج بحدسهم القوي وقدرتهم على فهم مشاعر الآخرين.</string>
+
+    <string name="zodiac_leo">الأسد</string>
+    <string name="zodiac_leo_desc">شخصية الأسد واثقة وكاريزمية، تحب الظهور والقيادة، وسخية جداً مع من تحب. يميل مواليد هذا البرج إلى الفخر بأنفسهم، لكنهم دافئون ومخلصون بشكل كبير.</string>
+
+    <string name="zodiac_virgo">العذراء</string>
+    <string name="zodiac_virgo_desc">شخصية العذراء منظمة ودقيقة، تحب الكمال في كل شي، وعملية جداً بتفكيرها. يتميز مواليد هذا البرج بالذكاء التحليلي والاهتمام بأدق التفاصيل.</string>
+
+    <string name="zodiac_libra">الميزان</string>
+    <string name="zodiac_libra_desc">شخصية الميزان دبلوماسية وتحب التوازن، تسعى دائماً للعدل والانسجام، واجتماعية بشكل كبير. يميل مواليد هذا البرج لتقدير الجمال والفن والعلاقات المتناغمة.</string>
+
+    <string name="zodiac_scorpio">العقرب</string>
+    <string name="zodiac_scorpio_desc">شخصية العقرب قوية وغامضة، عاطفتها عميقة جداً، وعزيمتها لا تلين. يتميز مواليد هذا البرج بالولاء الشديد والقدرة على اكتشاف حقيقة الأمور بسهولة.</string>
+
+    <string name="zodiac_sagittarius">القوس</string>
+    <string name="zodiac_sagittarius_desc">شخصية القوس مغامرة ومتفائلة، تحب الحرية والاستكشاف، وصريحة جداً بآرائها. يميل مواليد هذا البرج لحب السفر والتعلم المستمر عن العالم.</string>
+
+    <string name="zodiac_capricorn">الجدي</string>
+    <string name="zodiac_capricorn_desc">شخصية الجدي طموحة ومنضبطة، تحب تحقيق أهدافها بصبر، وواقعية جداً بتفكيرها. يتميز مواليد هذا البرج بالمسؤولية العالية والإصرار على النجاح.</string>
+
+    <string name="zodiac_aquarius">الدلو</string>
+    <string name="zodiac_aquarius_desc">شخصية الدلو مستقلة ومبتكرة، تحب الأفكار الجديدة وتفكر خارج الصندوق دائماً. يميل مواليد هذا البرج لحب الإنسانية والدفاع عن قضايا مجتمعهم.</string>
+
+    <string name="zodiac_pisces">الحوت</string>
+    <string name="zodiac_pisces_desc">شخصية الحوت حالمة وحساسة، فنية بطبعها، وعاطفتها غزيرة جداً تجاه من حولها. يتميز مواليد هذا البرج بالخيال الواسع والتعاطف العميق مع الآخرين.</string>
+
+</resources>
